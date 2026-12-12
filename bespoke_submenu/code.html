@@ -1,0 +1,510 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zambial Emeralds — Bespoke Submenu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#9B7B46',
+        'light-primary': '#00271E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#143D33',
+        'light-on-primary-container': '#7FA89B',
+        'light-secondary': '#765A28',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD799',
+        'light-on-secondary-container': '#795C2A',
+        'light-tertiary': '#391711',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#522C25',
+        'light-on-tertiary-container': '#C89288',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#DCE4E0',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#C0C8C4',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#A5CFC1',
+        'dark-primary': '#A5CFC1',
+        'dark-on-primary': '#0C372D',
+        'dark-primary-container': '#143D33',
+        'dark-on-primary-container': '#7FA89B',
+        'dark-secondary': '#E7C185',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#5C4212',
+        'dark-on-secondary-container': '#D4B075',
+        'dark-tertiary': '#F3B9AE',
+        'dark-on-tertiary': '#4B261F',
+        'dark-tertiary-container': '#522C25',
+        'dark-on-tertiary-container': '#C89288',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#414845',
+        'dark-on-surface-variant': '#C0C8C4',
+        'dark-outline': '#8B928F',
+        'dark-outline-variant': '#414845',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#3E665A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-screen overflow-x-hidden bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary py-gutter-sm px-4 sm:px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center sm:justify-between text-center sm:text-left gap-gutter-sm sm:gap-gutter-md">
+      <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider">
+        Complimentary Insured Worldwide Delivery · GIA &amp; IGI Certified
+      </span>
+      <div class="flex items-center gap-gutter-lg">
+        <span data-design-text-token="label-sm" class="hidden md:inline font-body text-label-sm">
+          Speak with a Gemologist: +1 (212) 575-1672
+        </span>
+        <a href="../zambial_emeralds_appointments/code.html" data-design-text-token="label-sm" class="font-body text-label-sm underline underline-offset-4 hover:text-light-inverse-primary">
+          Book Private Viewing
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-page-margin">
+      <div class="grid grid-cols-3 items-center py-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span></button>
+          <div class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../zambial_emeralds_appointments/code.html" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary uppercase tracking-wider whitespace-nowrap">
+            Appointments
+          </a>
+          <a href="../zambial_emeralds_homepage/code.html#journal" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary uppercase tracking-wider whitespace-nowrap">
+            The Journal
+          </a>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center">
+          <a href="../zambial_emeralds_homepage/code.html" class="inline-flex items-center justify-center">
+            <img src="data:image/png;base64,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" alt="Zambial Emeralds — Haute Joaillerie" class="h-8 sm:h-12 w-auto object-contain">
+          </a>
+        </div>
+
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <button type="button" aria-label="Currency and Region" class="hidden sm:inline-flex items-center gap-1 px-gutter-sm py-1 rounded-sm text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">language</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">USD</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+          </button>
+          <a href="../zambial_emeralds_homepage/code.html#gemstone-search" aria-label="Search gemstones" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </a>
+          <button type="button" aria-label="Account" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </button>
+          <button type="button" aria-label="Wishlist" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </button>
+          <button type="button" aria-label="Shopping Bag" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Bar with Bespoke Active -->
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center justify-center gap-gutter-xl py-gutter-sm border-t border-light-outline-variant">
+        <a href="../engagement_bridal_submenu/code.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Engagement &amp; Bridal</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../zambial_emeralds_gemstone_catalog/code.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Gemstones</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../jewelry_submenu/code.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Jewelry</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../diamonds_submenu/code.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Diamonds</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <span data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-primary uppercase tracking-wider border-b-2 border-light-primary pb-1 whitespace-nowrap">
+          <span>Bespoke</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_less</span>
+        </span>
+        <a href="../gifts_submenu/code.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Gifts</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+      </nav>
+      <!-- Mobile Navigation Drawer (lg:hidden) -->
+      <div id="mobile-nav-drawer" data-mobile-menu-panel class="hidden lg:hidden border-t border-light-outline-variant py-gutter-md flex flex-col gap-1">
+        <a href="../engagement_bridal_submenu/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Engagement &amp; Bridal</a>
+        <a href="../zambial_emeralds_gemstone_catalog/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Gemstones</a>
+        <a href="../jewelry_submenu/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Jewelry</a>
+        <a href="../diamonds_submenu/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Diamonds</a>
+        <a href="#" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-primary bg-light-surface-variant">Bespoke</a>
+        <a href="../gifts_submenu/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Gifts</a>
+        <a href="../zambial_emeralds_appointments/code.html" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">Appointments</a>
+        <a href="../zambial_emeralds_homepage/code.html#journal" class="py-gutter-sm px-gutter-sm rounded-sm font-body text-label-md uppercase tracking-wider text-light-on-surface hover:bg-light-surface-container hover:text-light-primary">The Journal</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Open Bespoke Submenu (Left Category Rail + Dynamic Sub-Lists & Classic Creations + Hover Preview) -->
+  <main id="bespoke-mega-menu" class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Category Rail (3 cols) -->
+      <aside class="lg:col-span-3 flex flex-col gap-1 pb-gutter-md lg:pb-0 lg:pr-gutter-md border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+        <button type="button" data-bespoke-cat="design-own" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBiXaj6qs--WLrNjfQ40QDk_r9pF3II9Qo5o7aEhMTYEyJ11ar9C5jIsnvy3AnR55LVIdkfE2vV5-WG1W6PwbFFvd-eCmNcuPjV-c18URptN_ZyjMi03rxFs9v-3bF9AqUQuTvyB-Hp9DJuOoMZdP-SxROwT-1futjtFXJrKHIzChv1FU90r0lJcYGjK4hc6ggbJfIzt3S68nV-4l3v2r117wkYp_m4w4rcsvDMSDw8-nA38WY7cQG45q6ige8" data-preview-title="Bespoke Atelier Commission" data-preview-sub="Handcrafted from loose stone to final setting" class="bespoke-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary bg-light-surface-variant transition-colors duration-state-change">
+          Design Your Own
+        </button>
+        <button type="button" data-bespoke-cat="creations" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrC_hViVDI_DyqG06ztau-8cq5wCRe4Ga4iv3LLZzp9UVCamAwdjUxHTs4SkTPNFIc4TbsgkAum0zeEOcZ8LoK4camUALMIgDUEveTNKydUbjWXWZOV3_IkUVptL5_oBLWm3hIDq9h38IjP0J9YFh4tQtxwMJ-N-_w83s5opVLmiDwwSuIKnN7lPAk93QqiLpBY_ps69j95R_yAjTU71xpmZCpscrgXQviVNC_Uqu948s54vUglaUTzgYOk1LWCFLQ" data-preview-title="Signature Bespoke Creations" data-preview-sub="One-of-a-kind emerald, ruby &amp; sapphire heirlooms" class="bespoke-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Signature Creations
+        </button>
+        <button type="button" data-bespoke-cat="metals" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrD-le-NPPJI9jxp_Hqs_n5JY5L0yv-uqJtvmDFfqf_sW9ZuVi3tDqBRh2zvJBDy-v8_gmHaD5aA4kyyRhcZ45Dn4zAdqJMda4mx0J6ZyIp5ajN9T7EOLrYFHj4XSFW9hjpFHq50ESDotYH9r54IAc3CeZ8V9p0Mln-MfKz00rcy56_IlEwt7H4hPxmXbcde6cLLit_WiQfjuNdiyAv0owwHfv6AjckrwtsAvjIyUBZ3drAo9wNW1mPSt9geY6M5SUw" data-preview-title="Precious Metals &amp; Craft" data-preview-sub="Platinum 950, 18K Yellow &amp; Rose Gold" class="bespoke-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Metals &amp; Craftsmanship
+        </button>
+        <button type="button" data-bespoke-cat="process" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAGfxgzoCewbu2Uh8anZroiV7oDpHWPL8xC1ZObZjnijE4xFm7WaShY-55IEMD7GYC96SAxiX2lSqZJcPrf0--fnRCe5plaPjbq3uH8qQnsCGRpzngrD4BqCI543qQSCKAmAZbeN8l3nzEJh1MCVwdddI3PJZ3n2upWyns05uUJKSbURARnO9CN5rPX9eXvfRdpZ9E9MXMKnHSitg4U54GM2smM5dm43mdW_34Veh2JC35yYwD2Lr8086qzNvRTtg" data-preview-title="The Atelier Process" data-preview-sub="4-step bespoke journey with our master jewelers" class="bespoke-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          The Atelier Process
+        </button>
+        <button type="button" data-bespoke-cat="consultation" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBvhyd65aB074EFbZaw3ksJXd6lE8JUnSAW4t8wQoA5GQLOQ8lN_Mz4_te6Wl0cT4dq17CP98KlBK9CfISRti1-vnWDOMyScobXbQYyy9qxTxH5yW5wYmkm-Xlz_fAy4xzZgvDHJXZ-HLhenXt5ylsP9wXKGe8ynYkst5CtxIPfQFs9RwT6IEgfCamTcJ8JtRLzmxfnXR_UjZVwjOfLWQncfaN4NiQdSYIZcCxBm_DCm8ZDtq5BSTPn2QMWoA7Z" data-preview-title="Private Viewing &amp; Consultation" data-preview-sub="Meet our Fifth Avenue gemologists in person or virtually" class="bespoke-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Private Consultation
+        </button>
+        <a href="../zambial_emeralds_homepage/code.html#bespoke" class="mt-gutter-md px-gutter-md py-gutter-xs font-body text-label-md font-bold text-light-primary hover:underline">
+          Start a Commission &gt;
+        </a>
+      </aside>
+
+      <!-- Middle Dynamic Sub-Lists & Classic Products (6 cols) -->
+      <div class="lg:col-span-6">
+        <!-- Panel 1: Design Your Own -->
+        <div data-bespoke-panel="design-own" class="bespoke-panel grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Custom Commissions</p>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrD-le-NPPJI9jxp_Hqs_n5JY5L0yv-uqJtvmDFfqf_sW9ZuVi3tDqBRh2zvJBDy-v8_gmHaD5aA4kyyRhcZ45Dn4zAdqJMda4mx0J6ZyIp5ajN9T7EOLrYFHj4XSFW9hjpFHq50ESDotYH9r54IAc3CeZ8V9p0Mln-MfKz00rcy56_IlEwt7H4hPxmXbcde6cLLit_WiQfjuNdiyAv0owwHfv6AjckrwtsAvjIyUBZ3drAo9wNW1mPSt9geY6M5SUw" data-preview-title="Custom Engagement Ring" data-preview-sub="Pair your diamond or gemstone with a bespoke mount" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">diamond</span><span>Custom Engagement Ring</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrC_hViVDI_DyqG06ztau-8cq5wCRe4Ga4iv3LLZzp9UVCamAwdjUxHTs4SkTPNFIc4TbsgkAum0zeEOcZ8LoK4camUALMIgDUEveTNKydUbjWXWZOV3_IkUVptL5_oBLWm3hIDq9h38IjP0J9YFh4tQtxwMJ-N-_w83s5opVLmiDwwSuIKnN7lPAk93QqiLpBY_ps69j95R_yAjTU71xpmZCpscrgXQviVNC_Uqu948s54vUglaUTzgYOk1LWCFLQ" data-preview-title="Bespoke Gemstone Ring" data-preview-sub="Built around Colombian emerald, ruby or sapphire" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">diamond</span><span>Bespoke Gemstone Ring</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrCMAqk3zOvikangsRyy2x35GVqDyiOrmbMXQs5hqf3BShCcw4fvmI2WlJLwLrot_bm-rWXr_6gwjkccSt4zdyruYg2zWCg3NSPCSkqer3QLIc64W0ovHfM8BOyv5o_eiFvTkJVIIxxbHLcNY6CbvXJrDAoqjFAuMZa1YJdUEbv9l4LxQwr2OOKp8857l2TfkJ1OnXy-HkHqPCxnDkF-Uvr84pM55qcdqTi3Lxspqih3Jakw4HM8SMPY--CGQV5J_TE" data-preview-title="Custom Earrings &amp; Drops" data-preview-sub="Matched pairs set in platinum or 18K gold" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">water_drop</span><span>Custom Earrings &amp; Drops</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrB3X4oZs1fbFFnRQ7D4EWUAosDZh_tA9vEjwS-nCxzXAJN4rwZjzX0AudWdEu8KVR1WrH4AVS4TEEZeFdTlBVntKuzkw99v0iHn1KWjAvupv3nA_Tp58KUujIFrYzo4UbzWlDN17_3b9LZfwkb2hyMrkaj69rk4Yv2h10Hu2W-BP-f-LtvFJw90cSI4IulsSpSTFM8j1ESaYNYKZB28BdCSEDHvu3L6OEupvSAKVmLbHhXQPbSmGl7-aWkgLoz_Yw" data-preview-title="Custom Pendant &amp; Necklace" data-preview-sub="Solitaire drops and bespoke heirloom lockets" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">water_drop</span><span>Custom Pendant &amp; Necklace</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBiXaj6qs--WLrNjfQ40QDk_r9pF3II9Qo5o7aEhMTYEyJ11ar9C5jIsnvy3AnR55LVIdkfE2vV5-WG1W6PwbFFvd-eCmNcuPjV-c18URptN_ZyjMi03rxFs9v-3bF9AqUQuTvyB-Hp9DJuOoMZdP-SxROwT-1futjtFXJrKHIzChv1FU90r0lJcYGjK4hc6ggbJfIzt3S68nV-4l3v2r117wkYp_m4w4rcsvDMSDw8-nA38WY7cQG45q6ige8" data-preview-title="Heirloom Redesign" data-preview-sub="Reset family stones into timeless modern silhouettes" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">history_edu</span><span>Heirloom Redesign</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Classic Atelier Pieces</p>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Emerald" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrC_hViVDI_DyqG06ztau-8cq5wCRe4Ga4iv3LLZzp9UVCamAwdjUxHTs4SkTPNFIc4TbsgkAum0zeEOcZ8LoK4camUALMIgDUEveTNKydUbjWXWZOV3_IkUVptL5_oBLWm3hIDq9h38IjP0J9YFh4tQtxwMJ-N-_w83s5opVLmiDwwSuIKnN7lPAk93QqiLpBY_ps69j95R_yAjTU71xpmZCpscrgXQviVNC_Uqu948s54vUglaUTzgYOk1LWCFLQ" data-preview-title="Muzo Emerald Platinum Ring" data-preview-sub="3.40 ct Colombian Emerald · $14,800" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxT0ImqShGljUMMnOvKhYLqr0yCEYbLRkAqxjdwnhp0rMx62e3lrz3eDJAKDn3BoK6ok2gGWXgJg6L8AnYWbOzm6v4IO5vpf_-LKO3-LJvUIDnzNe2I_SmohoI77hiBxq9Q2vEEI4Rp11eHMfrPXbPZk7y5IYTrDkvXf0E4VnNkkOzDue5pwoMKwI511cT5_UaUUIrOZmo8JMHfbTbAR4iUxLZh_tMCng9sS1F_d43T_FBH0UuhEsc5ND2p1eFXQ" alt="Muzo Emerald Platinum Ring" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Muzo Emerald Ring</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$14,800</span>
+              </div>
+            </a>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Ruby" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBhyTayMAhQ1TzssjftOODRJI74u3Fclc4_lLJ1M5S43LNrftL6Cm_ppa_cRNF4YXhxeOhJbKCv0xe8XIOlWsnn108qS4YewQPBTNnJ0IPIJuK1MWvJdRNmt-b6rv6r5J4T2cjNnxkomCWychvAfYCoGIOiNk7a0OA0-B1IO0xW1CQMY_GJok8gVC7ViND1aOtLUxFTxxWlBPWVgZVeFR8QDD8zs6WhSew3YPQMjD1ASfvq2rv7xXLavnXGhg" data-preview-title="Burmese Ruby Halo Ring" data-preview-sub="2.15 ct Pigeon Blood Ruby · $18,400" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC45g_h7fOxOGgFobvOirUFLADeYue0vW_NAU6iQTA4vTxTj1T9UPB9i7UEqPq9iRPFL1QT78ryHKR5MjX1jchk5PoNWKWZJ7PCRxvgwbY6oPYYBdkvxXq5pz2ZXiV7dhGGiQG0oCStTHnZG2_nCIc0K0vHbBVNFvgsEHZ8BCtqUUqDiUM7HjaAG3vFBD1UhsU_4GWEqNlWe6-9vaQim3zbD6dY1VvU86xXydJtueYraNUnvMrFTfw1pBIxEA" alt="Burmese Ruby Halo Ring" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Burmese Ruby Halo</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$18,400</span>
+              </div>
+            </a>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Sapphire" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAWMTdEXw1Zf98tYC3w_KxSuLdhXlI0e_VN4AjCPCSGPlfFtiH7sHaPBApGdOsJYEnqnKi3UtJwpzX_eWBqybnUkPVeIOQK8NuFQoouykkxCuZzfntyIp_zGs3D18GG2vuE48JumeOv-P6uo4IfnvNpKvsPglIwYLk6yo9SGQoXfQrU53U9HIDPckiQOkiVarvxGv72u0kDuB-3efd6Rg3FWwS1V-yS1_bAbyZt73UpSf7r-tujfxmTyk7n0wqVLsVs" data-preview-title="Ceylon Sapphire Three-Stone" data-preview-sub="2.80 ct Royal Blue Sapphire · $11,900" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYUPyxUVhVrHy1hqzzPxJJjur41shiuArS7EyB9851pFrcWyeBS7teeGIR00ofHq0C0caDNMUoZlkRvqKF8g_McirQ82KbTLLtuBi70kip0Qiqn0HV6M9bkC7fbjt7s5ziOSdqrKRwn_qREt6Sd9UscNpxzTV4ZmuwCQs83cDRUQHQza6Z-gWkaIouxv11F-6nuYvxRWbuyEL8bjHwxjOn5WkVX5H5yVTx44XxSRZ-wHQdN625tC_sh72rck1srbBN" alt="Ceylon Sapphire Three-Stone" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Ceylon Sapphire Ring</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$11,900</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Panel 2: Signature Creations -->
+        <div data-bespoke-panel="creations" class="bespoke-panel hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">High Jewelry Editions</p>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Emerald" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBvhyd65aB074EFbZaw3ksJXd6lE8JUnSAW4t8wQoA5GQLOQ8lN_Mz4_te6Wl0cT4dq17CP98KlBK9CfISRti1-vnWDOMyScobXbQYyy9qxTxH5yW5wYmkm-Xlz_fAy4xzZgvDHJXZ-HLhenXt5ylsP9wXKGe8ynYkst5CtxIPfQFs9RwT6IEgfCamTcJ8JtRLzmxfnXR_UjZVwjOfLWQncfaN4NiQdSYIZcCxBm_DCm8ZDtq5BSTPn2QMWoA7Z" data-preview-title="The Imperial Emerald Suite" data-preview-sub="Hand-set Zambian &amp; Colombian emeralds" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYs1fcvQ1C-t1G8a--guh2witdWGlKr1szCf7_JfEa1vo91Rmbk3ThBy5xDJJzMCUbi456TUnStGoVfDbT1lyoo8aJ7WWEnyHVp21KHW1GgnVl-UrkaqT3m1-vi4Tg5vn4RopVwMEHkXe2no7OjXSoTjcDXowqQlnu--a1e3wkPynjDWG2WAOXP3K-CKSJX-qi6YylDK94PwhIhdLqesvlZbFgr6VAIersbCq4plwaEhNLxSEhBQd9-7LGFwzF" alt="Imperial Emerald Suite" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Imperial Emerald Suite</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$22,500</span>
+              </div>
+            </a>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Ruby" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBdsEAME_0r6Ssgzmfl-IaEQE032HJl45Dcnq64ai6ELzW1ZRIrDVDZ41RHrT0DG8WnYsrRy7uJcK57q73-S6xfdVqlwBKl81SWjnmuqPuRWoGntuBsyOvR2Ea_aL33VTJOW-UyaFhIwX6e-3VhNJqe3bfqeoiQ0voZlDCJWySuLlkPMbmOeaSQCnR-Sdtx4PQYosb9cpfB_yAYmNOGwqyKO5VD47zauR25HQO9gMXW05zQwC3amMszWbhryg" data-preview-title="Crimson Atelier Collection" data-preview-sub="Unheated Burmese rubies &amp; baguette diamonds" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnuvRBF51lPPwqqk7yGED58rY5jNTWzhwbaaxKi2jdiW1Q7GsQPEg8Qsr6okKazLcicPnPwjeXqHT_tVJIJvERRZhOow6lJVOvjdfSeyDqKQeAcPn8fEs3-a-1Q3eSCJi_NofvazCQNBRxQ8OpBnLvqMDAqm8C6jQ3G4FMeumiFkNSKpkIEwnUNWox7vPIAj6F4Vqso6rL9NR3VK_oKSm6pnayln0_55JSJhel5_SPqKefZcP98J1dwW9rsw" alt="Crimson Atelier Collection" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Crimson Atelier Ring</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$19,200</span>
+              </div>
+            </a>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Bridal &amp; Cocktail</p>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html?type=Sapphire" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrDROAghPIddxOIjPDQYobxsj5GQkjw1G4y2QIar0U7OgyeyNOHfmztij_0Q4egSd9n2tOuw3fl-RWcJz7MC8nfNxtZwTh6CzhkCxBaIJJc9AuSqpbutk0yY9_IhK2vwVcGvByF8Wy5lgnXzCnFDZ-AwP5ZLr5Mw1K9-AauGogXYThlaV0xc082zqyllybiAlpvToc-6QaJ8Uk_e92iBiKX6qj90AIXlJnEhLUPe0618gUNzNHfWSTNkXVttSwGdHmo" data-preview-title="Royal Ceylon Solitaire" data-preview-sub="Velvet blue sapphire in hand-forged platinum" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjXCgqjASAE7iq14OTwa2VqCbGr3HcXLVrOgtX229B_8po23O2gNVP2vaCUw-L2OXoElebVdsFxoHMduwv_H_7Me43cknAiC8sVTZltrEH1GXFDPW39OXpQwrhFX0Ynazmuw-Hp8feaR5VHh2uDW8Rdv15KmFxT-2d84PQim8a5kUEAOb02S_cKERbnzr8cK9WGH53AiTLZT2IOFFwAlbGRGr1jH7EfzRMpjcGnEvL9UBrv8R12CBGTQ1sFMn3OHg" alt="Royal Ceylon Solitaire" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Royal Ceylon Solitaire</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$16,400</span>
+              </div>
+            </a>
+            <a href="../zambial_emeralds_gemstone_catalog/code.html" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrCMAqk3zOvikangsRyy2x35GVqDyiOrmbMXQs5hqf3BShCcw4fvmI2WlJLwLrot_bm-rWXr_6gwjkccSt4zdyruYg2zWCg3NSPCSkqer3QLIc64W0ovHfM8BOyv5o_eiFvTkJVIIxxbHLcNY6CbvXJrDAoqjFAuMZa1YJdUEbv9l4LxQwr2OOKp8857l2TfkJ1OnXy-HkHqPCxnDkF-Uvr84pM55qcdqTi3Lxspqih3Jakw4HM8SMPY--CGQV5J_TE" data-preview-title="Atelier Diamond Drops" data-preview-sub="Custom matched D-color pears &amp; ovals" class="bespoke-sub-link flex items-center gap-gutter-sm p-gutter-xs rounded-sm hover:bg-light-surface-container transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWEOMTnm4ZftO39o4T4M1UecCvsPN2HSU68lP3zTXo02AiIUfFrcqI4DOFfE26YWMjt7Jb4PH86w9MV2BZKRjl4aOGyM4YgF1-4zBQYdMdU3QATGwb2BntnE6vP3Yy8ovfgZLbScFSAkzyfRm5uBPJzjHU3EM98ZnDwHMcPlcyPYJYIjPf65TaJeeDcZW2Cv2yLITrrJgIqlbezslIW97_rxY_CYitbZLGFyIU_jCq1c4dge1VdUsWTI9QyMxr7Kw" alt="Atelier Diamond Drops" class="w-12 h-12 object-cover rounded-sm shrink-0">
+              <div class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface">Atelier Diamond Drops</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">$6,200</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Panel 3: Metals & Craftsmanship -->
+        <div data-bespoke-panel="metals" class="bespoke-panel hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Precious Metals</p>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrD-le-NPPJI9jxp_Hqs_n5JY5L0yv-uqJtvmDFfqf_sW9ZuVi3tDqBRh2zvJBDy-v8_gmHaD5aA4kyyRhcZ45Dn4zAdqJMda4mx0J6ZyIp5ajN9T7EOLrYFHj4XSFW9hjpFHq50ESDotYH9r54IAc3CeZ8V9p0Mln-MfKz00rcy56_IlEwt7H4hPxmXbcde6cLLit_WiQfjuNdiyAv0owwHfv6AjckrwtsAvjIyUBZ3drAo9wNW1mPSt9geY6M5SUw" data-preview-title="Platinum 950 Atelier" data-preview-sub="Dense, enduring white luster for heirloom mounts" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">workspace_premium</span><span>Platinum 950</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrCSfrT48AV6Ddc8e83d_JsCbi_Tb-ZmmvzEdZ9SRbFPmY-N82kuTJVNvigXAJ3AV6buZC-KcBMQOpytgGG2BXxFTYxrGfbf62VKjNGYQ0Ivr-znOUaoQtz-mxq0YendPy1YB3Nr0EgAetd91SyCwzHA35I8JU0joMPTwMEk6fIQzvEj56UTRPq0F1VxN275ldh22jWVd1TDqF7d2qrzBVGX4VGr8Z8CdY0YJQT25MYWRlnz-zB7zNikzA_vkLxs5rk" data-preview-title="18K Yellow Gold" data-preview-sub="Warm classic alloy ideal for emeralds &amp; rubies" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">workspace_premium</span><span>18K Yellow Gold</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAGOrGKGY7HMF_z03UetmeMUlER-TgPG21MuNonwK6tf4t3obQVrR_FrZxLeNtrXXKnHuq7F9OHPgpLIvVqsr9Vi9e4sz2hPw00hA4MaN-dQbkqXReolBZ6a_rtjENz0TuLqdYnF4Z0tlk8hlb1i98RGbgewMa7hvY23StSIHEE0oCvvj4VtKOqK21ex3yaq7w5AdTeepsdrQ5MZJjphLXkpMaUqfKokTc7bVnqHWY5lTY0b-7wjTkxmzs" data-preview-title="18K Rose Gold" data-preview-sub="Romantic blush tone for vintage-inspired settings" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">workspace_premium</span><span>18K Rose Gold</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAxk3qNxUCg1r84nmupO6eKL5fY8sTAXBeEySfbS8fXD8VY0Y6kUMhFJQvNWKP7TwFqjvzL1r5sw2Sj2uL52AUiEKKgMDrNDZYTq-Kz0zYRbRsDcuyfZHXzTyCM-6FiCvdAc16_Ib9Pr8oX4BXVfy6QUz6m4YGxcOHRE0qbOyQ0MfIPrsXYe86YhgfutsHHRbGHsyxH4yNMzvFDLWJn2tco7WXHElODke90janp6cAg7pba6ldEgPU_Mm2lSkw" data-preview-title="Two-Tone Gallery Mounts" data-preview-sub="18K gold band with platinum claw prongs" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">workspace_premium</span><span>Two-Tone Gallery Mounts</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Bench Techniques</p>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBiXaj6qs--WLrNjfQ40QDk_r9pF3II9Qo5o7aEhMTYEyJ11ar9C5jIsnvy3AnR55LVIdkfE2vV5-WG1W6PwbFFvd-eCmNcuPjV-c18URptN_ZyjMi03rxFs9v-3bF9AqUQuTvyB-Hp9DJuOoMZdP-SxROwT-1futjtFXJrKHIzChv1FU90r0lJcYGjK4hc6ggbJfIzt3S68nV-4l3v2r117wkYp_m4w4rcsvDMSDw8-nA38WY7cQG45q6ige8" data-preview-title="Hand-Forged Filigree" data-preview-sub="Delicate metalwork shaped under microscope" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">handyman</span><span>Hand-Forged Filigree</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAGfxgzoCewbu2Uh8anZroiV7oDpHWPL8xC1ZObZjnijE4xFm7WaShY-55IEMD7GYC96SAxiX2lSqZJcPrf0--fnRCe5plaPjbq3uH8qQnsCGRpzngrD4BqCI543qQSCKAmAZbeN8l3nzEJh1MCVwdddI3PJZ3n2upWyns05uUJKSbURARnO9CN5rPX9eXvfRdpZ9E9MXMKnHSitg4U54GM2smM5dm43mdW_34Veh2JC35yYwD2Lr8086qzNvRTtg" data-preview-title="Pavé &amp; Micro-Setting" data-preview-sub="Seamless diamond halos &amp; French-cut bands" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">handyman</span><span>Pavé &amp; Micro-Setting</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrC_hViVDI_DyqG06ztau-8cq5wCRe4Ga4iv3LLZzp9UVCamAwdjUxHTs4SkTPNFIc4TbsgkAum0zeEOcZ8LoK4camUALMIgDUEveTNKydUbjWXWZOV3_IkUVptL5_oBLWm3hIDq9h38IjP0J9YFh4tQtxwMJ-N-_w83s5opVLmiDwwSuIKnN7lPAk93QqiLpBY_ps69j95R_yAjTU71xpmZCpscrgXQviVNC_Uqu948s54vUglaUTzgYOk1LWCFLQ" data-preview-title="Custom Engraving" data-preview-sub="Hand-engraved dates, monograms &amp; crests" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">edit</span><span>Custom Engraving</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 4: The Atelier Process -->
+        <div data-bespoke-panel="process" class="bespoke-panel hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Four-Step Journey</p>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrCGpQzRJcEaKd9Bxi1nbscQlF2y98Zi-mcvNK1JDoJ1lzbNtkYoYCjeoBewW3AwlbD8_L0-zI2GL2NtAZu8dN8D1LmLTaflTa9H5i0Q7o4PLJyNZjFjMX4WSTG9SyuIDuFVWjIcD5ajue0GOjvdO3RM0G1P_tCCKO85FvvWqZPMFhWJ-b6BWPp20e1apbb7koPIGujs1lVOj4QuKNt1_OprsOvR81jxPBaqDep4YduW_opCeNTCVjTs64xRdlSk" data-preview-title="1. Loose Stone Curation" data-preview-sub="Select from GIA &amp; GRS certified loose gems" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">diamond</span><span>1. Loose Stone Curation</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrAGfxgzoCewbu2Uh8anZroiV7oDpHWPL8xC1ZObZjnijE4xFm7WaShY-55IEMD7GYC96SAxiX2lSqZJcPrf0--fnRCe5plaPjbq3uH8qQnsCGRpzngrD4BqCI543qQSCKAmAZbeN8l3nzEJh1MCVwdddI3PJZ3n2upWyns05uUJKSbURARnO9CN5rPX9eXvfRdpZ9E9MXMKnHSitg4U54GM2smM5dm43mdW_34Veh2JC35yYwD2Lr8086qzNvRTtg" data-preview-title="2. Sketch &amp; 3D CAD" data-preview-sub="Architectural proportions tailored to your stone" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">architecture</span><span>2. Sketch &amp; 3D CAD</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBiXaj6qs--WLrNjfQ40QDk_r9pF3II9Qo5o7aEhMTYEyJ11ar9C5jIsnvy3AnR55LVIdkfE2vV5-WG1W6PwbFFvd-eCmNcuPjV-c18URptN_ZyjMi03rxFs9v-3bF9AqUQuTvyB-Hp9DJuOoMZdP-SxROwT-1futjtFXJrKHIzChv1FU90r0lJcYGjK4hc6ggbJfIzt3S68nV-4l3v2r117wkYp_m4w4rcsvDMSDw8-nA38WY7cQG45q6ige8" data-preview-title="3. Wax Model Approval" data-preview-sub="Inspect a 1:1 resin prototype before casting" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">egg</span><span>3. Wax Model Approval</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrC_hViVDI_DyqG06ztau-8cq5wCRe4Ga4iv3LLZzp9UVCamAwdjUxHTs4SkTPNFIc4TbsgkAum0zeEOcZ8LoK4camUALMIgDUEveTNKydUbjWXWZOV3_IkUVptL5_oBLWm3hIDq9h38IjP0J9YFh4tQtxwMJ-N-_w83s5opVLmiDwwSuIKnN7lPAk93QqiLpBY_ps69j95R_yAjTU71xpmZCpscrgXQviVNC_Uqu948s54vUglaUTzgYOk1LWCFLQ" data-preview-title="4. Master Setting &amp; Hallmark" data-preview-sub="Hand-finished in our New York atelier" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">verified</span><span>4. Master Setting &amp; Hallmark</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 5: Private Consultation -->
+        <div data-bespoke-panel="consultation" class="bespoke-panel hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Concierge Services</p>
+            <a href="../zambial_emeralds_appointments/code.html" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBvhyd65aB074EFbZaw3ksJXd6lE8JUnSAW4t8wQoA5GQLOQ8lN_Mz4_te6Wl0cT4dq17CP98KlBK9CfISRti1-vnWDOMyScobXbQYyy9qxTxH5yW5wYmkm-Xlz_fAy4xzZgvDHJXZ-HLhenXt5ylsP9wXKGe8ynYkst5CtxIPfQFs9RwT6IEgfCamTcJ8JtRLzmxfnXR_UjZVwjOfLWQncfaN4NiQdSYIZcCxBm_DCm8ZDtq5BSTPn2QMWoA7Z" data-preview-title="Book Private Viewing" data-preview-sub="Fifth Avenue salon or live video appointment" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">support_agent</span><span>Book Private Viewing</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrDROAghPIddxOIjPDQYobxsj5GQkjw1G4y2QIar0U7OgyeyNOHfmztij_0Q4egSd9n2tOuw3fl-RWcJz7MC8nfNxtZwTh6CzhkCxBaIJJc9AuSqpbutk0yY9_IhK2vwVcGvByF8Wy5lgnXzCnFDZ-AwP5ZLr5Mw1K9-AauGogXYThlaV0xc082zqyllybiAlpvToc-6QaJ8Uk_e92iBiKX6qj90AIXlJnEhLUPe0618gUNzNHfWSTNkXVttSwGdHmo" data-preview-title="Speak with a Master Gemologist" data-preview-sub="Direct guidance on carat, origin &amp; clarity" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">support_agent</span><span>Speak with a Gemologist</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#trust-strip" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrD5yhgYtUykNJZmYq-GRjYbFfv-ZDA1pYg7XSxpl5Ajxa0LWYmcTxv1cyYlEEQcXjOr24mYGUig0D4ROfoMRYKcIdDH_8cQX-W0AJIhQJA8HZ-AXl5ZRDdBMXA1KfyCw6ER4DEEcjn1BjQV2sL5FJs2oBtmbeTsN-AKAD0q3eA5ImDPifRqx9arqb7r5VGKeFmgqEgfVgcQ3ufxOsiG5vBNlchdx3y6oTI2tDvaE93LXoho1DbWCEQaJ7_vFbWvhRQU" data-preview-title="GIA &amp; GRS Certification" data-preview-sub="Independent laboratory provenance on every piece" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">verified</span><span>GIA &amp; GRS Certification</span></a>
+            <a href="../zambial_emeralds_homepage/code.html#bespoke" data-preview-img="https://lh3.googleusercontent.com/aida/ALJJyrBdsEAME_0r6Ssgzmfl-IaEQE032HJl45Dcnq64ai6ELzW1ZRIrDVDZ41RHrT0DG8WnYsrRy7uJcK57q73-S6xfdVqlwBKl81SWjnmuqPuRWoGntuBsyOvR2Ea_aL33VTJOW-UyaFhIwX6e-3VhNJqe3bfqeoiQ0voZlDCJWySuLlkPMbmOeaSQCnR-Sdtx4PQYosb9cpfB_yAYmNOGwqyKO5VD47zauR25HQO9gMXW05zQwC3amMszWbhryg" data-preview-title="Lifetime Care &amp; Resizing" data-preview-sub="Complimentary annual inspection &amp; polishing" class="flex items-center gap-gutter-sm bespoke-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">build</span><span>Lifetime Care &amp; Resizing</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Right Preview Image Card (3 cols) -->
+      <div class="lg:col-span-3 flex flex-col gap-gutter-sm pt-gutter-md lg:pt-0 border-t lg:border-t-0 lg:border-l border-light-outline-variant lg:pl-gutter-lg">
+        <div class="w-full h-52 overflow-hidden rounded-sm bg-light-surface-container">
+          <img id="bespoke-menu-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAVxDOYHzawfyPgeJrbMohxaQ2_1DzXpwWK3VSlaWEVMlGp4U6iP-K9cZ5n1fUoEevFBKYcG5_EDMj2enw7TJk1XN1E0y5_pAyDAbw9PHEtxVWDniZSiZgES8DLIOxo96Yaenyy9jU6uasBaCZAsw96lxc0lAoewbEC6tdVxAkBCaEpgOSF5l_q-y90kS_u0PHgQ-GIA9D3Fe3YQqS1eqpVXCdm7if1HDo_q8AxqVPGlq8BKbKJyhsAu5SuzXo" alt="Bespoke Atelier Commission" class="w-full h-full object-cover transition-opacity duration-state-change">
+        </div>
+        <div class="flex flex-col gap-1">
+          <p id="bespoke-menu-preview-title" data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface">Bespoke Atelier Commission</p>
+          <p id="bespoke-menu-preview-sub" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Handcrafted from loose stone to final setting</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var catBtns = document.querySelectorAll('.bespoke-cat-btn');
+      var panels = document.querySelectorAll('.bespoke-panel');
+      var previewImg = document.getElementById('bespoke-menu-preview-img');
+      var previewTitle = document.getElementById('bespoke-menu-preview-title');
+      var previewSub = document.getElementById('bespoke-menu-preview-sub');
+
+      function updatePreview(el) {
+        var img = el.getAttribute('data-preview-img');
+        var title = el.getAttribute('data-preview-title');
+        var sub = el.getAttribute('data-preview-sub');
+        if (previewImg && img) {
+          previewImg.src = img;
+          previewImg.alt = title || 'Bespoke preview';
+        }
+        if (previewTitle && title) previewTitle.textContent = title;
+        if (previewSub) previewSub.textContent = sub || 'Handcrafted in 18K gold or platinum';
+      }
+
+      function activateCategory(catKey, btnEl) {
+        catBtns.forEach(function (b) {
+          b.classList.remove('bg-light-surface-variant');
+        });
+        if (btnEl) {
+          btnEl.classList.add('bg-light-surface-variant');
+        }
+        panels.forEach(function (p) {
+          if (p.getAttribute('data-bespoke-panel') === catKey) {
+            p.classList.remove('hidden');
+          } else {
+            p.classList.add('hidden');
+          }
+        });
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('mouseenter', function () {
+          activateCategory(btn.getAttribute('data-bespoke-cat'), btn);
+          updatePreview(btn);
+        });
+        btn.addEventListener('click', function () {
+          activateCategory(btn.getAttribute('data-bespoke-cat'), btn);
+          updatePreview(btn);
+        });
+      });
+
+      document.querySelectorAll('.bespoke-sub-link').forEach(function (link) {
+        link.addEventListener('mouseenter', function () { updatePreview(link); });
+        link.addEventListener('focus', function () { updatePreview(link); });
+      });
+    })();
+  </script>
+
+
+  <script>
+    (function () {
+      var toggle = document.querySelector('[data-mobile-menu-toggle]');
+      var drawer = document.querySelector('[data-mobile-menu-panel]');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isOpen = !drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden', isOpen);
+          toggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        });
+        drawer.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      var filterToggle = document.getElementById('mobile-filter-toggle');
+      var filterAside = document.getElementById('catalog-filter-sidebar');
+      if (filterToggle && filterAside) {
+        filterToggle.addEventListener('click', function () {
+          var isHidden = filterAside.classList.contains('hidden');
+          filterAside.classList.toggle('hidden', !isHidden);
+          filterAside.classList.toggle('flex', isHidden);
+          filterToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body></html>
